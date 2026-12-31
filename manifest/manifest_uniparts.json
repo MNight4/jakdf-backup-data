@@ -151,6 +151,14 @@
       "icon_data_file": "game_assets/Sprite/tex_ui_icn_item_06190.png",
       "entry_tier": 5,
       "entry_uuid": 619300
+    },
+    {
+      "part_name_full": "[Bovine-Type Kaiju β] Unimaterial",
+      "part_name_base": "Unimaterial",
+      "part_name_pref": "[Bovine-Type Kaiju β]",
+      "icon_data_file": "game_assets/Sprite/tex_ui_icn_item_06200.png",
+      "entry_tier": 5,
+      "entry_uuid": 620300
     }
   ],
   "unipart_data": [
@@ -780,6 +788,39 @@
       "SeriesId": "119",
       "Position": "Leg",
       "AssetPath": "\"119003\""
+    },
+    {
+      "Id": "1201",
+      "Name": {
+        "en": "\"Bovine-Type Unipart β [Arms]\"",
+        "ja": "\"牛型ユニパーツβ［腕］\"",
+        "ko": "\"황소형 유니 부품β [팔]\""
+      },
+      "SeriesId": "120",
+      "Position": "Arm",
+      "AssetPath": "\"120001\""
+    },
+    {
+      "Id": "1202",
+      "Name": {
+        "en": "\"Bovine-Type Unipart β [Body]\"",
+        "ja": "\"牛型ユニパーツβ［体］\"",
+        "ko": "\"황소형 유니 부품β [몸]\""
+      },
+      "SeriesId": "120",
+      "Position": "Body",
+      "AssetPath": "\"120002\""
+    },
+    {
+      "Id": "1203",
+      "Name": {
+        "en": "\"Bovine-Type Unipart β [Legs]\"",
+        "ja": "\"牛型ユニパーツβ［脚］\"",
+        "ko": "\"황소형 유니 부품β [다리]\""
+      },
+      "SeriesId": "120",
+      "Position": "Leg",
+      "AssetPath": "\"120003\""
     }
   ],
   "unipart_definitions": {
@@ -1864,6 +1905,26 @@
           3260,
           4350,
           5440
+        ]
+      },
+      {
+        "Id": "12001",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "12002",
+        "StatusType": "Shield",
+        "AttackAttribute": "",
+        "Values": [
+          1440,
+          1920,
+          2400
         ]
       },
       {
@@ -3957,6 +4018,57 @@
         ],
         "RecommendedRole": "Attacker",
         "AssetPath": "\"119000\""
+      },
+      {
+        "Id": "120",
+        "Name": {
+          "en": "\"Bovine-Type Unipart β\"",
+          "ja": "\"牛型ユニパーツβ\"",
+          "ko": "\"황소형 유니 부품β\""
+        },
+        "IngredientItemIds": [
+          "620000",
+          "620100",
+          "620200",
+          "620300"
+        ],
+        "SetStatusBonusIds": [
+          "12001",
+          "12002"
+        ],
+        "SetAbilityId": "80120",
+        "SetAbilityDescription": {
+          "en": "\"- After the equipped unit activates Overflow Attack:\n1. Applies DMG Taken Reduction +{effect 0 0}% (2 turn(s)) to the equipped unit.\n2. Applies DMG Taken Reduction +{effect 1 0}% (2 turn(s)) to all other allies.\"",
+          "ja": "\"◆装備者がオーバーフロー攻撃を発動した後、\n1.装備者に被ダメージ軽減+{effect 0 0}%（2ターン）を付与する。\n2.装備者以外の味方全体に被ダメージ軽減+{effect 1 0}%（2ターン）を付与する。\"",
+          "ko": "\"◆장착자가 오버플로우 공격을 발동한 후,\n1. 장착자에게 받는 대미지 감소 +{effect 0 0}%(2턴)를 부여한다.\n2. 장착자 이외의 아군 전체에게 받는 대미지 감소 +{effect 1 0}%(2턴)를 부여한다.\""
+        },
+        "KeywordHelpIds": [],
+        "BonusValues": [
+          {
+            "Position": [
+              0,
+              0
+            ],
+            "Values": [
+              1200,
+              1600,
+              2000
+            ]
+          },
+          {
+            "Position": [
+              1,
+              0
+            ],
+            "Values": [
+              360,
+              480,
+              600
+            ]
+          }
+        ],
+        "RecommendedRole": "Defender",
+        "AssetPath": "\"120000\""
       },
       {
         "Id": "195",

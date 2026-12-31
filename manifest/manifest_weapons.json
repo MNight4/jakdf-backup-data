@@ -450604,6 +450604,26 @@
         ]
       },
       {
+        "Id": "12001",
+        "StatusType": "Attack",
+        "AttackAttribute": "",
+        "Values": [
+          2810,
+          3740,
+          4680
+        ]
+      },
+      {
+        "Id": "12002",
+        "StatusType": "Shield",
+        "AttackAttribute": "",
+        "Values": [
+          1440,
+          1920,
+          2400
+        ]
+      },
+      {
         "Id": "700007",
         "StatusType": "Hp",
         "AttackAttribute": "",
